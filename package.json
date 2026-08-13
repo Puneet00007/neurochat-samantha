@@ -1,0 +1,20 @@
+{
+  "name": "nanban-companion",
+  "version": "0.1.0",
+  "description": "Nanban — a warm mental-wellness companion chatbot prototype (inspired by Her)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "api": "node server.js",
+    "web": "npm --prefix web run dev",
+    "setup": "npm install && npm --prefix web install",
+    "build": "npm --prefix web run build",
+    "start:prod": "npm --prefix web run build && node server.js",
+    "test": "node tests/risk.test.mjs",
+    "test:respond": "node tests/respond.test.mjs",
+    "test:all": "node tests/risk.test.mjs && node tests/respond.test.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

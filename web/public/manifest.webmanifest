@@ -1,0 +1,13 @@
+{
+  "name": "Nanban — a friend who listens",
+  "short_name": "Nanban",
+  "description": "A private, warm AI companion for mental wellness and emotional support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171310",
+  "theme_color": "#171310",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

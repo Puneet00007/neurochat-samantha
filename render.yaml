@@ -1,0 +1,20 @@
+# Render one-click blueprint → https://render.com/docs/blueprint-spec
+# Steps: push repo to GitHub → render.com → New + → Blueprint → pick repo → Apply.
+services:
+  - type: web
+    name: nanban
+    runtime: node
+    plan: free
+    buildCommand: npm install --no-audit --no-fund && npm --prefix web install --no-audit --no-fund && npm --prefix web run build
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Optional — server-side LLM key (NOT needed for the default on-device brain):
+      # - key: LLM_KEY
+      #   sync: false
+      # - key: LLM_BASE_URL
+      #   value: https://api.openai.com/v1
+      # - key: LLM_MODEL
+      #   value: gpt-4o-mini
